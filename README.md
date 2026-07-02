@@ -296,4 +296,4 @@ The report has **6 interactive pages** including:
 
 # Project Outcome
 
-We successfully developed a house price prediction system that estimates property prices using machine learning techniques. Out of all tested methods, the Gradient Boosting Regressor achieved the highest accuracy and was chosen as the final model. The project also showcases complete data analytics skills through Python, SQL, and Power BI integration.
+I successfully developed a house price prediction system that estimates property prices using machine learning techniques. Out of all tested methods, the Gradient Boosting Regressor achieved the highest accuracy and was chosen as the final model. The project also showcases complete data analytics skills through Python, SQL, and Power BI integration.
